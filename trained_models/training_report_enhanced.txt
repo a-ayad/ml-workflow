@@ -1,0 +1,29 @@
+Model Performance on Enriched Training Data
+================================================================================
+
+CLASSICAL RANDOM FOREST
+  RMSE: 2770.11 kbps
+  MAE:  1250.78 kbps
+  R²:   0.6936
+
+CLASSICAL XGBOOST
+  RMSE: 2700.25 kbps
+  MAE:  1182.21 kbps
+  R²:   0.7089
+
+NN NEURAL NETWORK SMALL
+  RMSE: 4960.18 kbps
+  MAE:  1506.19 kbps
+  R²:   0.0177
+
+NN NEURAL NETWORK MEDIUM
+  RMSE: 4968.86 kbps
+  MAE:  1462.98 kbps
+  R²:   0.0143
+
+NN NEURAL NETWORK LARGE
+  RMSE: 19264.66 kbps
+  MAE:  1812.69 kbps
+  R²:   -13.8171
+
+Best Model: classical_xgboost (RMSE: 2700.25)

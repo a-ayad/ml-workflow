@@ -1,0 +1,11 @@
+supabase
+python-dotenv
+psycopg2
+requests
+opencv-python
+numpy
+pandas
+scikit-learn
+xgboost
+tensorflow
+matplotlib

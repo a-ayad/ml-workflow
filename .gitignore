@@ -1,0 +1,25 @@
+#virtual environments
+venv/
+.env/
+#Python cache
+__pycache__/
+*.py[cod]
+#IDE files
+.vscode/
+.idea/
+#macOS files
+.DS_Store
+#log files
+*.log
+#database files
+*.sqlite3
+
+#dataset files (tracked by DVC)
+data/
+#model files (tracked by DVC)
+models/
+artifacts/*.tmp
+#.env files
+.env
+# MLflow default local runs (we will configure a server, but just in case)
+mlruns/
